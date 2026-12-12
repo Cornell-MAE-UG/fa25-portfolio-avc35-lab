@@ -16,35 +16,25 @@ When looking at the aircraft as a sociotechnical system, its safety depends not 
 
 ## Ethical Issues, Scope, and Relevant Evidence
 
-There are several ethical issues associated with the Boeing 737 MAX, including conflicts of interest, unequal distribution of risk, competitive pressures, assumptions regarding human performance, and the limitations of regulatory compliance. I chose to narrow my analysis to three questions:
+Several ethical issues occurred with the Boeing 737 MAX, including conflicts of interest, unequal distribution of risk, assumptions regarding employee performance, and the limitations of regulatory compliance. This analysis focuses on three central questions:
 
-1. Should Boeing MCAS engineers have refused to approve the expansion of the system's capabilities until additional safety assessments and testing were conducted?
-2. Should Boeing engineers and managers responsible for technical documentation have ensured that changes to MCAS were reflected in pilot manuals and training?
+1. Should Boeing MCAS engineers have refused to approve the expansion of the system's capabilities until additional safety assessments and testing were done?
+2. Should Boeing engineers and project managers responsible for technical documentation have ensured that changes to MCAS were reflected in pilot manuals and training?
 3. Should FAA regulators have required more rigorous and independent verification of Boeing's compliance with safety standards?
 
-I selected these issues because they address three different opportunities to prevent the accidents: engineering design, communication, and regulatory oversight.
-
-From a technical standpoint, the original MCAS design relied on a single AOA sensor, despite the aircraft having multiple sensors. Boeing also expanded MCAS functionality during development, increasing the importance of reassessing its safety. Engineers relied on assumptions regarding how pilots would respond to unintended system behavior, without adequately accounting for the effects of multiple cockpit warnings on pilot performance [1].
+The original MCAS design relied on a single AOA sensor, despite the aircraft having multiple sensors. Boeing also expanded MCAS functionality during development, increasing the importance of reassessing its safety. Engineers relied on assumptions regarding how pilots would respond to unintended system behavior, without adequately accounting for the effects of multiple cockpit warnings on pilot performance [1].
 
 From an individual standpoint, Boeing engineers had discussed concerns regarding repeated MCAS activation during development, but these concerns did not result in sufficient additional certification testing. There were also gaps in communication between individuals responsible for engineering, documentation, and certification [2].
 
-From an organizational standpoint, Boeing had a financial incentive to avoid additional simulator training. Additionally, the FAA delegated certain certification responsibilities to Boeing employees, creating potential conflicts between their responsibilities to the FAA and their employer. Following the Lion Air accident, the aircraft remained in operation despite a risk assessment projecting additional fatal accidents if corrective measures were not implemented [2, 3].
-
-These facts demonstrate that the individuals with the most information and decision-making power were not necessarily the individuals exposed to the greatest risk.
+Regarding financial priorities, Boeing aimed to avoid additional simulator training for their pilots. Additionally, the FAA delegated certain certification responsibilities to Boeing employees, creating potential conflicts between their responsibilities to the FAA and their employer. Following the Lion Air accident, the aircraft remained in operation despite a risk assessment projecting additional fatal accidents if corrective measures were not implemented [2, 3]. These facts showcasethat the individuals with the most information and decision-making power were not necessarily the individuals exposed to the greatest risk.
 
 ## Assumptions and Definitional Clarification
 
-While there is substantial evidence regarding the development of the 737 MAX, there are still missing facts that must be considered before assigning ethical responsibility.
+While there is substantial evidence regarding the development of the 737 MAX, there are still missing facts that must be considered before assigning ethical responsibility. It is reasonable to assume that competitive pressures and development costs influenced engineering decisions, given Boeing's financial incentives. However, this does not necessarily mean that individual engineers intentionally prioritized profit over safety. We also do not know the full extent of each engineer's knowledge of MCAS or what alternative designs were considered. Given the communication gaps within Boeing, some engineers may not have understood how their individual systems interacted with the aircraft as a whole. Employees may have been hesitant to raise concerns due to organizational hierarchy and potential professional consequences.
 
-It is reasonable to assume that competitive pressures and development costs influenced engineering decisions, given Boeing's financial incentives. However, this does not necessarily mean that individual engineers intentionally prioritized profit over safety. We also do not know the full extent of each engineer's knowledge of MCAS or what alternative designs were considered. Given the communication gaps within Boeing, some engineers may not have understood how their individual systems interacted with the aircraft as a whole. Similarly, employees may have been hesitant to raise concerns due to organizational hierarchy and potential professional consequences.
+It is also important to clarify several value-laden terms, since different stakeholders may interpret them differently. Boeing may have defined safety and reliability through meeting internal and FAA standards, while passengers and victims' families may have defined them through the aircraft's ability to operate safely under realistic conditions. Similarly, quality could mean meeting individual technical requirements or ensuring that the entire system performs as intended.
 
-It is also important to clarify several value-laden terms, since different stakeholders may interpret them differently.
-
-Boeing may have defined **safety** and **reliability** through meeting internal and FAA standards, while passengers and victims' families may have defined them through the aircraft's ability to operate safely under realistic conditions. Similarly, **quality** could mean meeting individual technical requirements or ensuring that the entire system performs as intended.
-
-**Honesty** could be defined as providing factually accurate information or, more broadly, ensuring that stakeholders receive all information necessary to understand the risks they face. Finally, **failure** could refer to a component not meeting its requirements or to the inability of an organization to prevent foreseeable harm.
-
-For this analysis, I believe these terms should be defined based on their implications for the entire sociotechnical system rather than regulatory compliance alone.
+Honesty could be defined as providing factually accurate information or, more broadly, ensuring that stakeholders receive all information necessary to understand the risks they face. Failure can refer to a component not meeting its defined requirements or to the inability of an organization to prevent foreseeable harm. For this analysis, I claim these terms should be defined based on their implications for the entire sociotechnical system rather than regulatory compliance alone.
 
 ## Ethical Analysis
 
@@ -72,11 +62,11 @@ Individual engineers may not have had the authority to delay certification or re
 
 These constraints may partially excuse individuals who lacked sufficient information or authority. However, they also demonstrate why ethical engineering requires changes beyond the individual level.
 
-At the **individual level**, engineers should receive ethics training that addresses conflicts between employer loyalty and public safety. Engineers should also document unresolved safety concerns, communicate the limitations of their systems, and consult individuals with expertise outside their own discipline. Stronger professional networks could provide additional support when escalating concerns.
+At the individual level, engineers should receive ethics training that addresses conflicts between employer loyalty and public safety. Engineers should also document unresolved safety concerns, communicate the limitations of their systems, and consult individuals with expertise outside their own discipline. Stronger professional networks could provide additional support when escalating concerns.
 
-At the **organizational level**, Boeing could establish independent safety review boards with the authority to halt design approval. Significant changes to safety-critical systems should require updated safety assessments and reviews of associated documentation and training. Whistleblower protections and improved communication between engineering teams could also reduce the barriers associated with raising concerns.
+At the organizational level, Boeing could establish independent safety review boards with the authority to halt design approval. Significant changes to safety-critical systems should require updated safety assessments and reviews of associated documentation and training. Whistleblower protections and improved communication between engineering teams could also reduce the barriers associated with raising concerns.
 
-At the **systemic level**, the FAA should increase independent oversight of safety-critical certification decisions and limit delegation where conflicts of interest cannot be adequately addressed. Greater international coordination between regulatory agencies could provide additional independent review. Industry-wide safety standards should also ensure that investing in safety does not place manufacturers at a competitive disadvantage.
+At the systemic level, the FAA should increase independent oversight of safety-critical certification decisions and limit delegation where conflicts of interest cannot be adequately addressed. Greater international coordination between regulatory agencies could provide additional independent review. Industry-wide safety standards should also ensure that investing in safety does not place manufacturers at a competitive disadvantage.
 
 ## Conclusion
 
