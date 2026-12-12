@@ -5,8 +5,6 @@ description: Final Engineering Ethics Analysis - Boeing 737 MAX
 technologies: [Technical Writing, Research]
 image: /assets/images/plane.jpg
 ---
-# Beyond Regulatory Compliance: An Ethical Analysis of the Boeing 737 MAX
-
 
 ## Background
 
