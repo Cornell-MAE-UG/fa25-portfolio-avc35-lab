@@ -8,11 +8,11 @@ image: /assets/images/plane.jpg
 
 ## Background
 
-The Boeing 737 MAX case demonstrates how engineering failures can extend beyond the technical design of a system. In response to competition from the Airbus A320neo, Boeing developed the 737 MAX as a derivative of its existing 737 aircraft. The incorporation of larger engines changed certain aerodynamic characteristics of the aircraft, leading to the development of the Maneuvering Characteristics Augmentation System (MCAS).
+The Boeing 737 MAX case demonstrates how engineering failures can extend beyond the technical design of a system. In response to competition from the Airbus A320neo, Boeing rapidly developed the 737 MAX as another product based off its existing 737 aircraft. The incorporation of larger engines changed certain aerodynamic characteristics of the aircraft, leading to the development of the Maneuvering Characteristics Augmentation System (MCAS).
 
-In October 2018 and March 2019, Lion Air Flight 610 and Ethiopian Airlines Flight 302 were involved in fatal accidents associated with erroneous angle-of-attack (AOA) sensor data and MCAS activation. Although the design of MCAS played a significant role in these accidents, there were also failures in communication, pilot training, engineering decision-making, and regulatory oversight.
+In October 2018 and March 2019, Lion Air Flight 610 and Ethiopian Airlines Flight 302 were involved in fatal accidents associated with faulty angle-of-attack (AOA) sensor data and MCAS activation. The design of MCAS played a significant role in these accidents, however factors in the communication, pilot training, engineering decision-making, and regulatory oversight also played a key role in these tragedies.
 
-When looking at the aircraft as a sociotechnical system, its safety depends not only on the performance of its mechanical and electrical components but also on the people operating, designing, and regulating it. Using the Luegenbiehl framework and the American Society of Mechanical Engineers (ASME) Code of Ethics, I will analyze the ethical responsibilities of these individuals and organizations.
+When looking at the aircraft as a sociotechnical system, its safety depends not only on the performance of its mechanical and electrical components but also on the people operating, designing, and regulating it. Using the Luegenbiehl framework and the American Society of Mechanical Engineers (ASME) Code of Ethics, the Boeing 737 MAX crashes will be used as case study to examine the ethical responsibilities of these individuals and organizations.
 
 ## Ethical Issues, Scope, and Relevant Evidence
 
