@@ -10,7 +10,7 @@ image: /assets/images/blade_CAD_side.png
 Our team was tasked with designing and experimentally validating a small-scale wind turbine blade optimized for power generation at low to moderate wind speeds that modeled a Weibull distribution. Our objective was to outperform an existing NACA 4412 blade design while accounting for material, geometric, and experimental constraints.
 
 ## Design Process
-We selected a NACA 6409 airfoil with increased camber and reduced thickness while maintaining the original blade's chord and pitch distributions. We utilized MATLAB and blade element momentum theory and thin disk theory to predict aerodynamic loading, power generation, and bending stresses before developing a CAD model for fabrication.
+We selected a NACA 6409 airfoil with increased camber and reduced thickness while maintaining the original blade's chord and pitch distributions. We selected this airfoil to optimize for lower wind speeds, targeting wind speed around 5m/s. We utilized MATLAB and blade element momentum theory and thin disk theory to predict aerodynamic loading, power generation, and bending stresses before developing a CAD model for fabrication, as seen below.
 ![CAD model]({{ "/assets/images/blade_CAD_side.png" | relative_url }}){: .full_width}
 ![CAD model]({{ "/assets/images/blade_CAD_top.png" | relative_url }}){: .full_width}
 
