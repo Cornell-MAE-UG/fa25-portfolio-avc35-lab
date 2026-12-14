@@ -3,12 +3,20 @@ layout: project
 title: Wind Turbine Blade Design
 description: Heat Transfer & Fluids Lab Final Project
 technologies: [CAD, Experimental Design, Technical Writing, MATLAB]
-image: /assets/images/pvpanel.png
+image: /assets/images/blade_CAD_side.png
 ---
 
+### Project Overview
+Our team was tasked with designing and experimentally validating a small-scale wind turbine blade optimized for power generation at low to moderate wind speeds. Our objective was to outperform an existing NACA 4412 blade design while accounting for material, geometric, and experimental constraints.
 
-Reflection:
+### Design Process
+We selected a NACA 6409 airfoil with increased camber and reduced thickness while maintaining the original blade's chord and pitch distributions. We utilized MATLAB and blade element momentum theory to predict aerodynamic loading, power generation, and bending stresses before developing a CAD model for fabrication.
+![CAD model]({{ "/assets/images/blade_CAD_side.png" | relative_url }}){: .full_width}
+![CAD model]({{ "/assets/images/blade_CAD_top.png" | relative_url }}){: .full_width}
 
-The heat transfer problem I chose to reflect on is Question 1 from Problem Set 4. The problem involved a photovoltaic panel with all 3 modes of heat transfer acting within and on several layers of differing materials. From this question, I learned how to derive and draw a thermal resistance network. This allowed me to reinforce the concepts lectured on in class and apply the appropriate equations to determine each thermal resistance of the network. In addition, I was able to apply concepts such as a steady-state energy balance on nodes of the thermal resistance network and how to determine the solar-to-electricity conversion efficiency. These concepts and equations are all key tools to utilize when solving heat transfer problems, and also allowed me to feel more comfortable with the subjects.
 
-[Download my problem set]({{ "/assets/hw4HT.pdf" | relative_url }}) in PDF format.
+### Testing and Results
+We conducted wind tunnel testing at wind speeds ranging from 2 to 6 m/s, using LabVIEW to collect rotational speed, torque, and power measurements. At 5 m/s, our design outperformed all eight reference blades and achieved a **171.5% increase in maximum recorded power output** compared to our baseline design. Our highest recorded power output was 2.025 W at 6 m/s.
+
+### My Contribution
+I contributed to the aerodynamic and structural analysis of the blade, utilizing thin disk theory and given design parameters to ensure material and torque brake limits were not exceeded. I also contributed to protocol development and experimental testing to assess the effectiveness of our design. For our documentation, I assisted with our final presentation and final report writeup.  
